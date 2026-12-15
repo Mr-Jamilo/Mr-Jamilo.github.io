@@ -28,7 +28,7 @@ jobs:
           iso=$(TZ=Europe/London git log -1 --format=%cd --date=format-local:%Y-%m-%d)
           human=$(date -d "$iso" '+%-d %B %Y')
           mkdir _site
-          cp index.html styles.css script.js CNAME _site/
+          cp index.html styles.css script.js CNAME favicon.svg favicon.ico apple-touch-icon.png _site/
           sed -i \
             -e "s/__LAST_UPDATED_ISO__/$iso/" \
             -e "s/__LAST_UPDATED__/$human/" \
